@@ -6,7 +6,7 @@ Het wordt stilaan tijd dat jullie de echte locatie ontdekken van dit mystery wee
 En hoe kan dat beter voor een hechte groep IT vrienden, dan het ontleden van een README file in een GIT repo !!!
 
 Ik ben momenteel hier in Skurdalen (Noorwegen) en hou jullie vakkundig in de gaten: mijn coordinaten 60.4807023,8.2936105
-Dat is ongeveer 1600km fietsen + een overzetbootje verwijderd van jullie droomvilla!!! De organisatie heeft zijn uiterste best gedaan om jullie te verwennen en van alle mogelijke fasciliteiten te voorzien.
+Dat is ongeveer 1600km fietsen + een overzetbootje verwijderd van jullie droomvilla!!! De organisatie heeft zijn uiterste best gedaan om jullie te verwennen en van alle mogelijke faciliteiten te voorzien.
 
 Genoeg gezeverd: GO GO GO GOOOO
 Volgende opdrachten zullen leiden naar de exacte locatie van jullie villa:
@@ -31,6 +31,7 @@ Voor deel 2 maken we het net iets moeilijker, hier gaan we voor een echt complex
 - Vermenigvuldig met het aantal dagen in een schrikkeljaar
 - Neem hiervan de vierkantswortel.
 - Gelukkig zijn er tegenwoordig rekenmachines. Onthou dit getal.
+
 
 Het eerste getal en het tweede getal is het exacte verschil in locatie tussen jullie droomvilla en mijn klein schattig berghuisje waar ik dit weekend zal vertoeven.
 Als je even verder rekent zou je de exacte locatie moeten weten.
